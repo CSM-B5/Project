@@ -1,0 +1,25 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw medical imaging data
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.nrrd
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
