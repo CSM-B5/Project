@@ -1,0 +1,5 @@
+Dataset,Number_of_Scans,Number_of_Patients
+Training,1,1015
+Training,2,118
+Validation,1,179
+Validation,2,20
